@@ -118,7 +118,6 @@ def fine_tune_bert(train_dataset, val_dataset, output_dir='models/bert_spam_clas
         per_device_eval_batch_size=batch_size,
         warmup_steps=500,
         weight_decay=0.01,
-        logging_dir=f'{output_dir}/logs',
         logging_steps=100,
         eval_strategy="epoch",
         save_strategy="epoch",
